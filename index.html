@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASWI AVX | Building Smart Software Solutions</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f7ff',
+                            100: '#e0effe',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            900: '#1e3a8a',
+                            darkBg: '#0b0f19',
+                            cardBg: '#161b26'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-darkBg text-slate-100 font-sans antialiased selection:bg-brand-600 selection:text-white">
+
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-brand-darkBg/80 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <span class="text-2xl font-black tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-500">ASWI AVX</span>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#services" class="text-slate-300 hover:text-white transition duration-200">Services</a>
+                    <a href="#portfolio" class="text-slate-300 hover:text-white transition duration-200">Portfolio</a>
+                    <a href="#about" class="text-slate-300 hover:text-white transition duration-200">About</a>
+                </nav>
+
+                <!-- CTA Button Header -->
+                <div class="hidden md:flex items-center">
+                    <a href="#contact" class="px-5 py-2 text-sm font-medium text-white bg-brand-600 hover:bg-brand-700 rounded-lg transition duration-200 shadow-lg shadow-brand-600/20">
+                        Start Your Project
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" type="button" class="text-slate-400 hover:text-white focus:outline-none" aria-label="Toggle Menu">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-4 bg-brand-darkBg border-b border-slate-800">
+            <nav class="flex flex-col space-y-3">
+                <a href="#services" class="text-slate-300 hover:text-white text-base py-1">Services</a>
+                <a href="#portfolio" class="text-slate-300 hover:text-white text-base py-1">Portfolio</a>
+                <a href="#about" class="text-slate-300 hover:text-white text-base py-1">About</a>
+                <a href="#contact" class="inline-block text-center px-4 py-2 text-sm font-medium text-white bg-brand-600 hover:bg-brand-700 rounded-lg transition duration-200">
+                    Start Your Project
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden py-20 lg:py-32">
+        <!-- Background Elements -->
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(37,99,235,0.1),transparent_50%)]"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_80%_80%,rgba(99,102,241,0.08),transparent_50%)]"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-brand-600/10 text-brand-400 border border-brand-600/20 mb-6">
+                Software & App Development Studio
+            </span>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
+                Building Smart <br class="hidden sm:inline" />
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-indigo-400 to-purple-500">
+                    Software Solutions
+                </span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-base sm:text-lg text-slate-400 mb-10 leading-relaxed">
+                We design, build, and scale digital products that optimize your business processes, enhance user engagement, and drive growth.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#contact" class="w-full sm:w-auto px-8 py-4 text-base font-semibold text-white bg-brand-600 hover:bg-brand-700 rounded-lg shadow-xl shadow-brand-600/20 transition-all duration-200 transform hover:-translate-y-0.5">
+                    Start Your Project
+                </a>
+                <a href="#portfolio" class="w-full sm:w-auto px-8 py-4 text-base font-semibold text-slate-300 hover:text-white bg-slate-800/60 hover:bg-slate-800 border border-slate-700/80 rounded-lg transition-all duration-200 transform hover:-translate-y-0.5">
+                    View Portfolio
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-slate-900/40 relative border-t border-slate-800/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Our Services</h2>
+                <p class="mt-4 text-slate-400">Comprehensive technology capabilities designed to scale your operations and elevate your digital experience.</p>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Service 1: Web Development -->
+                <div class="bg-brand-cardBg border border-slate-800 p-8 rounded-2xl hover:border-brand-600/50 transition-all duration-300 group">
+                    <div class="w-12 h-12 flex items-center justify-center bg-blue-500/10 text-blue-400 rounded-xl mb-6 group-hover:bg-brand-600 group-hover:text-white transition duration-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Web Development</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        We build highly optimized, secure, and modern web applications tailored to your specific demands, ensuring responsive performance across all devices.
+                    </p>
+                </div>
+
+                <!-- Service 2: Mobile App Development -->
+                <div class="bg-brand-cardBg border border-slate-800 p-8 rounded-2xl hover:border-brand-600/50 transition-all duration-300 group">
+                    <div class="w-12 h-12 flex items-center justify-center bg-indigo-500/10 text-indigo-400 rounded-xl mb-6 group-hover:bg-brand-600 group-hover:text-white transition duration-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Mobile App Development</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Native and cross-platform mobile app creation that delivers seamless UI/UX, fast performance, and integration with device-specific features.
+                    </p>
+                </div>
+
+                <!-- Service 3: No-Code App Development -->
+                <div class="bg-brand-cardBg border border-slate-800 p-8 rounded-2xl hover:border-brand-600/50 transition-all duration-300 group">
+                    <div class="w-12 h-12 flex items-center justify-center bg-purple-500/10 text-purple-400 rounded-xl mb-6 group-hover:bg-brand-600 group-hover:text-white transition duration-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">No-Code App Development</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Accelerate your time-to-market with modern no-code solutions. We build highly scalable platforms without the traditional long-cycle coding times.
+                    </p>
+                </div>
+
+                <!-- Service 4: Business Automation -->
+                <div class="bg-brand-cardBg border border-slate-800 p-8 rounded-2xl hover:border-brand-600/50 transition-all duration-300 group">
+                    <div class="w-12 h-12 flex items-center justify-center bg-teal-500/10 text-teal-400 rounded-xl mb-6 group-hover:bg-brand-600 group-hover:text-white transition duration-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Business Automation</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Eliminate repetitive tasks. We design, configure, and implement custom logic flows and integrations to streamline your operational processes.
+                    </p>
+                </div>
+
+                <!-- Service 5: Photography & Creative Services -->
+                <div class="bg-brand-cardBg border border-slate-800 p-8 rounded-2xl hover:border-brand-600/50 transition-all duration-300 group md:col-span-2 lg:col-span-1">
+                    <div class="w-12 h-12 flex items-center justify-center bg-rose-500/10 text-rose-400 rounded-xl mb-6 group-hover:bg-brand-600 group-hover:text-white transition duration-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Photography & Creative Services</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        To pair with your digital tools, we capture professional visuals and design strategic branding assets that accurately reflect your company's image.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section (Placeholder) -->
+    <section id="portfolio" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Featured Projects</h2>
+                <p class="mt-4 text-slate-400">A brief glance at some of our recent software deployments and structural designs.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Project 1 -->
+                <div class="group relative bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden hover:border-slate-700 transition duration-300">
+                    <div class="h-64 bg-slate-800 flex items-center justify-center">
+                        <span class="text-slate-500 font-mono">[ Enterprise Platform Mockup ]</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-semibold text-brand-400">Web Development / Automation</span>
+                        <h4 class="text-xl font-bold text-white mt-2 mb-1">Apex CRM Core</h4>
+                        <p class="text-slate-400 text-sm">Custom backend and client dashboard that unified internal customer relations and automated task assignments.</p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="group relative bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden hover:border-slate-700 transition duration-300">
+                    <div class="h-64 bg-slate-800 flex items-center justify-center">
+                        <span class="text-slate-500 font-mono">[ Mobile App Mockup ]</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-semibold text-brand-400">Mobile App Development</span>
+                        <h4 class="text-xl font-bold text-white mt-2 mb-1">FitTrack Native</h4>
+                        <p class="text-slate-400 text-sm">Cross-platform iOS and Android fitness app integrating live biometric feedback and progress data graphs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Inquiry / Contact CTA -->
+    <section id="contact" class="py-20 bg-slate-900/60 border-t border-slate-800">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-br from-brand-cardBg to-brand-darkBg border border-slate-800 rounded-3xl p-8 sm:p-12 lg:p-16 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-brand-600/10 rounded-full blur-3xl -z-10"></div>
+                
+                <div class="text-center max-w-2xl mx-auto">
+                    <h2 class="text-3xl font-extrabold text-white sm:text-4xl mb-4">Ready to Start Your Project?</h2>
+                    <p class="text-slate-400 mb-8">
+                        Let's collaborate to build software solutions that move your organization forward. Fill out the form below to share details about your goal.
+                    </p>
+
+                    <!-- Contact Form -->
+                    <form class="space-y-4 text-left max-w-md mx-auto">
+                        <div>
+                            <label for="name" class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Name</label>
+                            <input type="text" id="name" placeholder="John Doe" class="w-full bg-slate-900 border border-slate-700/80 rounded-lg px-4 py-3 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-brand-600 transition duration-200">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Email Address</label>
+                            <input type="email" id="email" placeholder="john@example.com" class="w-full bg-slate-900 border border-slate-700/80 rounded-lg px-4 py-3 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-brand-600 transition duration-200">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Project Brief</label>
+                            <textarea id="message" rows="4" placeholder="Describe what you want to build..." class="w-full bg-slate-900 border border-slate-700/80 rounded-lg px-4 py-3 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-brand-600 transition duration-200"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-3 px-4 bg-brand-600 hover:bg-brand-700 text-white font-semibold rounded-lg shadow-lg shadow-brand-600/15 transition duration-200">
+                            Submit Inquiry
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800/80 bg-brand-darkBg/50 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div class="flex items-center space-x-2">
+                <span class="text-xl font-black tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-500">ASWI AVX</span>
+            </div>
+            <p class="text-xs text-slate-500">
+                &copy; 2026 ASWI AVX. All rights reserved. Built for modern agility.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Toggle Script -->
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
